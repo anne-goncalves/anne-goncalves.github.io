@@ -1,1 +1,24 @@
-{ "authorized_agents": [ { "url": "https://t1.antengo-sales-agent.metaltoad-sites.com", 
+{
+  "$schema": "https://adcontextprotocol.org/schemas/3.2.12/adagents.json",
+  "contact": {
+    "name": "Metal Toad test publisher",
+    "domain": "anne-goncalves.github.io"
+  },
+  "properties": [
+    {
+      "property_id": "test_site",
+      "property_type": "website",
+      "name": "Metal Toad test site",
+      "publisher_domain": "anne-goncalves.github.io",
+      "identifiers": [{ "type": "domain", "value": "anne-goncalves.github.io" }]
+    }
+  ],
+  "authorized_agents": [
+    {
+      "authorization_type": "property_ids",
+      "url": "https://t1.antengo-sales-agent.metaltoad-sites.com",
+      "authorized_for": "Antengo AdCP POC test",
+      "property_ids": ["test_site"]
+    }
+  ]
+}
